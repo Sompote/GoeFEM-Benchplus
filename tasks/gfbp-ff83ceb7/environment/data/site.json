@@ -1,0 +1,120 @@
+{
+ "stratigraphy": [
+  {
+   "top_m": 0.0,
+   "bottom_m": -1.2,
+   "description": "fill and alluvial sandy silt"
+  },
+  {
+   "top_m": -1.2,
+   "bottom_m": -2.8,
+   "description": "clay (molasse), heavily overconsolidated"
+  },
+  {
+   "top_m": -2.8,
+   "bottom_m": -5.2,
+   "description": "clayey sand (molasse)"
+  },
+  {
+   "top_m": -5.2,
+   "bottom_m": -7.6,
+   "description": "sandy clay (molasse)"
+  },
+  {
+   "top_m": -7.6,
+   "bottom_m": -8.6,
+   "description": "fine to medium sand"
+  },
+  {
+   "top_m": -8.6,
+   "bottom_m": -10.2,
+   "description": "sandy clay (molasse)"
+  },
+  {
+   "top_m": -10.2,
+   "bottom_m": -12.7,
+   "description": "fine to medium sand"
+  },
+  {
+   "top_m": -12.7,
+   "bottom_m": -21.0,
+   "description": "sandy clay (molasse)"
+  },
+  {
+   "top_m": -21.0,
+   "bottom_m": -35.0,
+   "description": "clay (molasse); ground becomes notably harder with depth"
+  }
+ ],
+ "groundwater": "water table 2 m below ground level outside the excavation, hydrostatic; dewatering inside the box to 1 m below each successive excavation level",
+ "profiles": [
+  {
+   "quantity": "bulk unit weight (kN/m3), layer values",
+   "depth_m": [
+    0.6,
+    2.0,
+    4.0,
+    6.4,
+    8.1,
+    9.4,
+    11.45,
+    16.85,
+    25.0
+   ],
+   "value": [
+    20,
+    22,
+    21,
+    22,
+    21,
+    22,
+    21,
+    22,
+    22
+   ],
+   "source": "source Table 2"
+  },
+  {
+   "quantity": "undrained shear strength cu (kPa), clay and clayey layers only, layer values from laboratory tests",
+   "depth_m": [
+    2.0,
+    4.0,
+    6.4,
+    9.4,
+    16.85,
+    25.0
+   ],
+   "value": [
+    300,
+    120,
+    210,
+    210,
+    210,
+    300
+   ],
+   "source": "source Table 2"
+  },
+  {
+   "quantity": "unconfined compressive strength UCS (MPa), layer values",
+   "depth_m": [
+    2.0,
+    4.0,
+    6.4,
+    9.4,
+    16.85,
+    25.0
+   ],
+   "value": [
+    0.75,
+    0.18,
+    0.54,
+    0.54,
+    0.54,
+    0.75
+   ],
+   "source": "source Table 2"
+  }
+ ],
+ "tests": "High-pressure K0-oedometer tests show the molasse is overconsolidated with a transition to normally consolidated behaviour at about 2 MPa vertical stress (preconsolidation pressure close to 2 MPa), and a measured at-rest earth pressure coefficient K0 of about 1.6 in the molasse (about 0.5 in the surface fill). High-pressure consolidated drained triaxial tests (confining stress 300 kPa to 3 MPa) show a clear dependence of the deformation modulus on confining stress, with large scatter. The sand beds are fine to medium, essentially cohesionless. Fill and alluvium are loose and permeable. No CPT or SPT data are given.",
+ "structures": "Diaphragm wall: reinforced concrete, 1.0 m thick (1.07 m as modelled), toe at 20.65 m, panel joints without moment continuity. Top of wall west part: partial slabs 0.4-0.45 m thick and a diagonal beam 1.0 m x 1.6 m; east part: cover slab at 0.0 and middle slab at 4.2 m, 0.85 m thick; base slab 0.45 m. Steel tubular struts (steel E = 210 GPa nominal): level 1 diameter 610 mm, wall 10 mm; level 2 diameter 660 mm, wall 12.5 mm; level 3 diameter 660 mm x 10 mm and 610 mm x 12.5 mm (the plan drawing labels the struts 666 x 10, 666 x 12.5 and 610 x 12.5 mm). Struts are hinged to the wall (no moment transfer). Strut 2-1 is the level-2 strut at section 1 (I1). Building A at section 1: one-storey masonry, 9 m x 27 m, shallow footings, 2 m from the wall. Houses on the south side: two storeys."
+}

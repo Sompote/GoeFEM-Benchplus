@@ -1,0 +1,66 @@
+{
+ "stratigraphy": [
+  {
+   "top_m": 0.0,
+   "bottom_m": -2.0,
+   "description": "made ground (fill, rubble) over sandy clayey silt with occasional gravel; drained"
+  },
+  {
+   "top_m": -2.0,
+   "bottom_m": -6.0,
+   "description": "river terrace deposits: dense to very dense silty or slightly clayey sandy gravel, occasional clay bands up to 0.9 m thick; highly permeable; water table near its base"
+  },
+  {
+   "top_m": -6.0,
+   "bottom_m": -7.4,
+   "description": "stiff fissured overconsolidated clay, uppermost sub-unit (thin at this section)"
+  },
+  {
+   "top_m": -7.4,
+   "bottom_m": -34.5,
+   "description": "very stiff, fissured, heavily overconsolidated silty marine clay (main upper sub-unit); the tunnel crowns lie in this unit"
+  },
+  {
+   "top_m": -34.5,
+   "bottom_m": -47.0,
+   "description": "very stiff fissured silty clay, lower sub-unit, siltier with claystone bands; the tunnel inverts lie in this unit"
+  },
+  {
+   "top_m": -47.0,
+   "bottom_m": -58.5,
+   "description": "very stiff sandy and silty clay (basal beds of the clay formation), more permeable than the units above"
+  },
+  {
+   "top_m": -58.5,
+   "bottom_m": -65.0,
+   "description": "very stiff clays and dense sands of the underlying formation; the source analysis treats this as a rigid base at 60 m"
+  }
+ ],
+ "groundwater": "water table at about 6 m depth (top of the clay), from site piezometers; hydrostatic below is the assumption of the source analysis. The clay is effectively undrained during the passage of each machine.",
+ "profiles": [
+  {
+   "quantity": "undrained shear strength from UU triaxial tests along the alignment, design line su = 75 + 5.5 z (kPa), z = depth in m (lower bound 40 + 3.5 z, upper bound 100 + 10 z)",
+   "depth_m": [
+    6,
+    10,
+    20,
+    30,
+    34,
+    40,
+    50
+   ],
+   "value": [
+    108,
+    130,
+    185,
+    240,
+    262,
+    295,
+    350
+   ],
+   "source": "source eq. 3.1c (site investigation design line for the whole route, evaluated at the listed depths); the text does not state whether z is measured from ground level or from the top of the clay"
+  }
+ ],
+ "tests": "Clay index properties from the route site investigation (by sub-unit, top to bottom): uppermost sub-unit Gs 2.54-2.65, w 24-36 %, wL 62-80 %, wP 25-33 %; main upper sub-unit Gs 2.55-2.65, w 22-30 %, wL 62-80 %, wP 22-34 %; lower sub-unit Gs 2.65-2.73, w 20-32 %, wL 58-82 %, wP 21-33 %; basal beds Gs 2.56-2.70, w 17-31 %, wL 44-82 %, wP 17-32 %. Laboratory and in-situ permeability at this site: kv 2e-12 to 1e-9 m/s and kh 7e-11 to 1e-10 m/s in the main upper sub-unit; kv 2e-12 to 2e-9 and kh 9e-10 to 4e-8 m/s in the lower sub-unit; kv 2e-12 to 1e-10 and kh 3e-10 to 1e-6 m/s in the basal beds. In-situ K0 from suction tests on high-quality samples scatters between 0.5 and 3; self-boring pressuremeter values form an upper bound; the route design profiles take K0 between 1.0 and 1.5. SPT su/N ratio 2-10 (mean 5.7). Effective strength from tests: shear box c' 25-58 kPa, phi'peak 19.4-24 deg, phi'residual 11.6-13.8 deg; triaxial c' 0-15 kPa (upper units) to 0-75 kPa (basal beds), phi'peak 20-23 deg, phi' on fissures 20 deg, residual 12 deg. Measured normalised undrained Young's modulus Eu/p'0 (main upper sub-unit): self-boring pressuremeter 1000-4000 at 0.001 % axial strain and 650-2000 at 0.01 %; triaxial 300-4000 at 0.001 % and 250-1200 at 0.01 % (other sub-units similar, see source Table 3.5). Bender element and hollow cylinder tests on the same clay elsewhere show cross-anisotropic small-strain stiffness with Ghh/Ghv about 1.5. Clay mineralogy dominated by illite and illite-smectite. Surficial layers: made ground and silt loose to firm; river terrace gravel dense to very dense.",
+ "structures": "Precast reinforced concrete segmental lining, internal diameter 6.2 m, ring length 1.6 m, bolted with gaskets; excavated diameter 7.1 m. Tail-void grouting through four ports at the tail of the shield during advance."
+}

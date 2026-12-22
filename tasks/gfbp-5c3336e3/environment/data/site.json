@@ -1,0 +1,102 @@
+{
+ "stratigraphy": [
+  {
+   "top_m": 0.0,
+   "bottom_m": -6.5,
+   "description": "residual sandy silt (MH), weathering grade V, firm to hard, with mica flakes and weathered rock fragments"
+  },
+  {
+   "top_m": -6.5,
+   "bottom_m": -8.5,
+   "description": "residual sandy silt, weathering grade IV"
+  },
+  {
+   "top_m": -8.5,
+   "bottom_m": -10.0,
+   "description": "weathering grade III (moderately weathered sedimentary rock), base of borehole log"
+  }
+ ],
+ "groundwater": "Depth of water table below ground (m), piezometers at crest / mid-slope / toe: 4.63 / 1.23 / 1.36 (about 1.5 years before drain installation, high water table); 6.14 / 3.26 / 0.95 (during drain installation, about 12 weeks before the wet spell); 5.68 / 5.09 / 1.77 (about 4 weeks after the end of the wet spell, at the end of another heavy rainfall); 11.26 / 8.25 / 2.34 (about 4.5 months after the wet spell, dry period). The drains lowered the water table by 1-4.6 m at the crest, 0.2-6.3 m at mid-slope and 0.1-1.9 m at the toe.",
+ "profiles": [
+  {
+   "quantity": "measured pore-water pressure on day 0, row A at the crest (ground RL 116.71 m) (kPa)",
+   "depth_m": [
+    0.47,
+    1.04,
+    1.98
+   ],
+   "value": [
+    -55.1,
+    -50.9,
+    -40.2
+   ],
+   "source": "source Fig. 24, digitised +/- 1 kPa"
+  },
+  {
+   "quantity": "measured pore-water pressure on day 0, row B on the slope face (ground RL 112.19 m) (kPa)",
+   "depth_m": [
+    0.47,
+    1.04,
+    1.98
+   ],
+   "value": [
+    -47.0,
+    -42.0,
+    -32.9
+   ],
+   "source": "source Fig. 25, digitised +/- 1 kPa"
+  },
+  {
+   "quantity": "daily rainfall (mm) on day d; 'depth_m' column holds the day number d (rain between d - 0.5 and d + 0.5 days on the source time axis)",
+   "depth_m": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "value": [
+    2.1,
+    34.2,
+    45.8,
+    28.0,
+    0,
+    32.9,
+    9.9,
+    0.5,
+    0.9,
+    8.2,
+    9.7,
+    0.5,
+    5.4,
+    36.5,
+    38.9,
+    32.0,
+    14.6,
+    8.1,
+    7.7,
+    0,
+    0
+   ],
+   "source": "source Fig. 13, digitised from a 400 dpi render (12.8 px/mm, +/- 0.5 mm); digitised total 316 mm against 296.8 mm stated in the text (6 % difference, unexplained)"
+  }
+ ],
+ "tests": "Mid-slope borehole (source Fig. 4 and text): natural water content 38-40 %, specific gravity 2.65, liquid limit 61 %, plastic limit 38.8 %, unit weight 17.5 kN/m3, void ratio about 1.0, USCS MH (sandy silt). Multistage consolidated drained triaxial tests at constant net confining pressure and matric suctions of 25, 50 and 100 kPa: c' = 5 kPa, phi' = 26 deg; the strength increase with suction falls from 26 deg below the air-entry value (about 15 kPa) to phi_b = 15 deg above it. Saturated permeability from field rising-head tests (Hvorslev): ks = 2.1e-7 m/s. Drying soil-water characteristic curve measured on undisturbed samples, Fredlund and Xing fit with C(psi) = 1: a = 44.25 kPa, n = 2.37, m = 2.1 (air-entry value about 15 kPa). No wetting curve was measured. Drain discharge measured two weeks after installation: about 1.1-1.7e-7 m/s (normalised by drain spacing, as reported). Lateral movements measured by inclinometers were less than 10 mm over the monitoring period.",
+ "structures": "Gravity retaining wall 1.1 m high at the toe. 33 horizontal drains: PVC, 100 mm diameter, perforated upper half, geotextile wrapped, 12-18 m long, 5 deg upward inclination, 3 m spacing, outlets 0.3 m above the wall top (about RL 104.9 m)."
+}

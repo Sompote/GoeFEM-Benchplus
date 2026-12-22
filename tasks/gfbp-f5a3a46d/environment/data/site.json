@@ -1,0 +1,165 @@
+{
+ "stratigraphy": [
+  {
+   "top_m": 0.0,
+   "bottom_m": -0.7,
+   "description": "miscellaneous fill"
+  },
+  {
+   "top_m": -0.7,
+   "bottom_m": -2.5,
+   "description": "plain fill"
+  },
+  {
+   "top_m": -2.5,
+   "bottom_m": -4.5,
+   "description": "silty clay, newly deposited"
+  },
+  {
+   "top_m": -4.5,
+   "bottom_m": -20.6,
+   "description": "muddy silty clay, very soft, sensitive, newly deposited (tunnels in this layer)"
+  },
+  {
+   "top_m": -20.6,
+   "bottom_m": -25.3,
+   "description": "silty clay"
+  },
+  {
+   "top_m": -25.3,
+   "bottom_m": -31.4,
+   "description": "silty fine sand (confined aquifer)"
+  },
+  {
+   "top_m": -31.4,
+   "bottom_m": -58.5,
+   "description": "silty fine sand, denser (confined aquifer)"
+  },
+  {
+   "top_m": -58.5,
+   "bottom_m": -60.8,
+   "description": "medium-coarse sand (confined aquifer)"
+  },
+  {
+   "top_m": -60.8,
+   "bottom_m": -63.2,
+   "description": "strongly weathered silty mudstone"
+  },
+  {
+   "top_m": -63.2,
+   "bottom_m": -80.0,
+   "description": "moderately weathered silty mudstone"
+  }
+ ],
+ "groundwater": "phreatic water table 1.5 m below ground surface in the fill and clays; confined water in the sands (layers below 25 m) which are highly permeable; the diaphragm wall toe at 65 m cuts off the confined aquifer",
+ "profiles": [
+  {
+   "quantity": "natural water content (%) at representative depths",
+   "depth_m": [
+    1.6,
+    3.6,
+    12.6,
+    22.6,
+    27.8,
+    45.3
+   ],
+   "value": [
+    30.1,
+    31.2,
+    38.4,
+    36.3,
+    30.3,
+    25.1
+   ],
+   "source": "source Fig. 4 (values printed on the figure; depths digitised +/- 1 m)"
+  },
+  {
+   "quantity": "void ratio e",
+   "depth_m": [
+    1.6,
+    3.6,
+    12.6,
+    22.6,
+    27.8,
+    45.3
+   ],
+   "value": [
+    0.86,
+    0.87,
+    1.07,
+    1.05,
+    0.86,
+    0.77
+   ],
+   "source": "source Fig. 4"
+  },
+  {
+   "quantity": "liquidity index",
+   "depth_m": [
+    1.6,
+    3.6,
+    12.6,
+    22.6
+   ],
+   "value": [
+    0.59,
+    0.65,
+    1.13,
+    1.13
+   ],
+   "source": "source Fig. 4"
+  },
+  {
+   "quantity": "oedometer compression modulus Es (MPa, 100-200 kPa)",
+   "depth_m": [
+    1.6,
+    3.6,
+    12.6,
+    22.6,
+    27.8,
+    45.3
+   ],
+   "value": [
+    4.95,
+    4.46,
+    3.23,
+    3.48,
+    11.56,
+    14.36
+   ],
+   "source": "source Fig. 4"
+  },
+  {
+   "quantity": "SPT N (blows)",
+   "depth_m": [
+    3.0,
+    12.6,
+    22.6,
+    27.8,
+    45.3
+   ],
+   "value": [
+    5.4,
+    2.2,
+    5.9,
+    15.1,
+    25.3
+   ],
+   "source": "source Fig. 4"
+  },
+  {
+   "quantity": "sensitivity St",
+   "depth_m": [
+    3.0,
+    12.6
+   ],
+   "value": [
+    2.56,
+    2.88
+   ],
+   "source": "source Fig. 4"
+  }
+ ],
+ "tests": "Investigation included SPT, heavy dynamic penetration, CPT, flat dilatometer and pumping tests, and laboratory index, consolidation, direct shear and triaxial tests (detailed results not reported). Muddy silty clay: w 38.4 %, e 1.07, liquidity index 1.13 (fluid-plastic), compression modulus 3.23 MPa, sensitivity 2.88. Bulk unit weights used in the source's model are about 18-19 kN/m3 for the clays and fills, 19 kN/m3 for the sands and 21-21.5 kN/m3 for the mudstones.",
+ "structures": "Diaphragm wall: reinforced concrete, 1.2 m thick on the tunnel side, 65 m deep. Struts: reinforced concrete at 1.8, 8.1, 13.5, 18.2 m, sections 0.6-1.6 m, concrete elastic modulus about 31-33 GPa; steel lattice columns on 1 m bored piles. Base slab at 22.5 m and four basement floor slabs replace the struts. Tunnel lining: RC segments 350 mm thick, 1.2 m rings, ID 5.5 m, bolted joints (segment concrete modulus about 34.5 GPa)."
+}

@@ -1,0 +1,8 @@
+{
+ "task": "gfbp-fbac66cd",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "factor_of_safety_1998": 1.0,
+  "slip_depth_below_clay_top": 10.0
+ }
+}

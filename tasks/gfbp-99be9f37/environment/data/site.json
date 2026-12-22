@@ -1,0 +1,97 @@
+{
+ "stratigraphy": [
+  {
+   "top_m": 0.0,
+   "bottom_m": -12.5,
+   "description": "grey clayey silt with silty clay; bulk unit weight 17.9 kN/m3, wL 33.9 %, wP 19.8 %, e0 0.996, compression index Cc 0.271, swelling index Cs 0.0226"
+  },
+  {
+   "top_m": -12.5,
+   "bottom_m": -22.5,
+   "description": "grey mucky clay (soft, very compressible); bulk unit weight 16.9 kN/m3, wL 43.0 %, wP 22.5 %, e0 1.362, compression index Cc 0.365, swelling index Cs 0.0304"
+  },
+  {
+   "top_m": -22.5,
+   "bottom_m": -25.0,
+   "description": "grey clay; bulk unit weight 17.7 kN/m3, wL 38.1 %, wP 21.0 %, e0 1.1, compression index Cc 0.249, swelling index Cs 0.0207"
+  },
+  {
+   "top_m": -25.0,
+   "bottom_m": -27.5,
+   "description": "grey sandy silt (more permeable); bulk unit weight 18.1 kN/m3, wL 34.9 %, wP 21.6 %, e0 0.925, compression index Cc 0.249, swelling index Cs 0.0207"
+  },
+  {
+   "top_m": -27.5,
+   "bottom_m": -31.5,
+   "description": "dark-green and straw-yellow silty clay (stiff); bulk unit weight 19.6 kN/m3, wL 35.2 %, wP 18.6 %, e0 0.7, compression index Cc 0.149, swelling index Cs 0.0124"
+  },
+  {
+   "top_m": -31.5,
+   "bottom_m": -40.0,
+   "description": "greyish-yellow clayey silt with silty clay (silty-sandy); bulk unit weight 19.2 kN/m3, wL 32.1 %, wP 19.2 %, e0 0.763"
+  },
+  {
+   "top_m": -40.0,
+   "bottom_m": -62.5,
+   "description": "grey silty clay; bulk unit weight 17.8 kN/m3, wL 37.1 %, wP 20.7 %, e0 0.7, compression index Cc 0.367, swelling index Cs 0.0306"
+  },
+  {
+   "top_m": -62.5,
+   "bottom_m": -85.0,
+   "description": "silty sand / sandy silt (deep aquifer); bulk unit weight 18.7 kN/m3, wL 34.6 %, wP 20.0 %, e0 0.824"
+  }
+ ],
+ "groundwater": "phreatic water table 1.0 m below ground; confined heads 4.5-5.9 m below ground in the sandy silt (25-27.5 m), 8.0-9.3 m in the clayey silt (31.5-40 m) and 11.8-13.2 m in the deep sandy layer (below 62.5 m)",
+ "profiles": [
+  {
+   "quantity": "initial void ratio e0 (layer values from the site investigation)",
+   "depth_m": [
+    6.25,
+    17.5,
+    23.75,
+    26.25,
+    29.5,
+    35.75,
+    51.25,
+    73.75
+   ],
+   "value": [
+    0.996,
+    1.362,
+    1.1,
+    0.925,
+    0.7,
+    0.763,
+    0.7,
+    0.824
+   ],
+   "source": "source table of geotechnical properties, layer values at layer mid-depth"
+  },
+  {
+   "quantity": "bulk unit weight (kN/m3)",
+   "depth_m": [
+    6.25,
+    17.5,
+    23.75,
+    26.25,
+    29.5,
+    35.75,
+    51.25,
+    73.75
+   ],
+   "value": [
+    17.9,
+    16.9,
+    17.7,
+    18.1,
+    19.6,
+    19.2,
+    17.8,
+    18.7
+   ],
+   "source": "source table of geotechnical properties"
+  }
+ ],
+ "tests": "Layer values from the site investigation report (given in the stratigraphy): bulk unit weight, liquid and plastic limits, initial void ratio, and oedometer compression and swelling indices Cc and Cs (Cc, Cs not reported for the two silty-sandy layers at 31.5-40 m and below 62.5 m). The deposit is described as typical normally consolidated soft clay of the region with low strength, high compressibility and low permeability; the grey mucky clay at 12.5-22.5 m (around the upper half of the tunnel) is the softest and least permeable layer, and the sandy silt at 25-27.5 m is markedly more permeable (about two orders of magnitude) than the clays.",
+ "structures": "Lining: precast C65 concrete segments, OD 15.00 m, ID 13.70 m, 0.65 m thick, 2.0 m rings. Shield: stepped steel skin, diameters 15.43 m (cutting wheel and slurry chamber), 15.40 m (supporting ring), 15.37 m (tail), length about 14 m. Tail void between the 15.37-15.43 m excavation and the 15.00 m lining extrados (about 0.19-0.21 m radially), filled by simultaneous grouting."
+}

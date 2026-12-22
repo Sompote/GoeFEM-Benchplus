@@ -1,0 +1,92 @@
+{
+ "stratigraphy": [
+  {
+   "top_m": 0.0,
+   "bottom_m": -24.0,
+   "description": "compacted crushed dolomite rockfill, dry unit weight 21.6 kN/m3, specific gravity of particles 2.64 (void ratio about 0.20), maximum particle size about 500 mm, dynamically compacted in 5 m lifts"
+  },
+  {
+   "top_m": -24.0,
+   "bottom_m": -27.5,
+   "description": "stiff ('hard plastic') red residual clay and tilled soil, 3-4 m thick"
+  },
+  {
+   "top_m": -27.5,
+   "bottom_m": -40.0,
+   "description": "limestone bedrock"
+  }
+ ],
+ "groundwater": "no water table within the fill; the 'wet' platforms had water injected into the fill below them every 3 days through buried pipes, the 'dry' platforms had a 0.3 m clay seal around them",
+ "profiles": [
+  {
+   "quantity": "field particle size distribution of the rockfill: percentage passing (%) versus particle diameter (mm); 'depth_m' holds the particle diameter in mm",
+   "depth_m": [
+    485,
+    390,
+    300,
+    195,
+    97,
+    49,
+    38,
+    30,
+    26,
+    19,
+    16,
+    12.6,
+    4.7,
+    2.3,
+    1.2
+   ],
+   "value": [
+    100,
+    88,
+    83,
+    77,
+    70,
+    58,
+    50,
+    47,
+    44,
+    39,
+    36,
+    32,
+    22,
+    17,
+    12
+   ],
+   "source": "source Fig. 2 (field curve), digitised +/- 2 % and +/- 10 % in diameter"
+  },
+  {
+   "quantity": "laboratory (scaled-down) grading used in the oedometer tests: percentage passing (%) versus particle diameter (mm); 'depth_m' holds the diameter in mm",
+   "depth_m": [
+    39,
+    20,
+    14.5,
+    12,
+    10.4,
+    7.4,
+    6.3,
+    4.9,
+    1.9,
+    0.9,
+    0.46
+   ],
+   "value": [
+    100,
+    78,
+    63,
+    57,
+    51,
+    43,
+    38,
+    31,
+    21,
+    15,
+    10
+   ],
+   "source": "source Fig. 2 (laboratory curve), digitised +/- 2 % and +/- 10 % in diameter"
+  }
+ ],
+ "tests": "Large oedometer creep tests (200 mm diameter, 200 mm high specimens of the scaled-down grading, compacted to dry unit weight 21.5 kN/m3), three vertical stress levels of 0.336, 0.738 and 1.114 MPa, each held for about 4 days, one dry and one saturated specimen (source Fig. 12, digitised +/- 0.03 % strain). Cumulative axial strain at the end of each level: dry 0.64 %, 1.08 %, 1.46 %; saturated 0.89 %, 1.56 %, 2.14 %. The time-dependent part within each level is small in these tests: about 0.02-0.06 % per level from 0.1 h to 100 h (source Fig. 13), with strains still increasing at the end of each level. A dry-wet cycled specimen behaved like the saturated one. Far-field reference: a magnetic extensometer about 14.5 m from the centre of the large dry platform (outside its influence) recorded about 5 mm of downward movement at 5 m depth between day 0 and the end of the test, which the authors attribute to creep of the embankment under its own weight (source Fig. 8b, digitised +/- 1 mm).",
+ "structures": "Rigid reinforced concrete platforms: 5 m x 5 m base / 10 m x 10 m top deck / 1.7 m high, and 3 m x 3 m base / 6 m x 6 m top deck / 1.1 m high, resting on the fill surface; load applied by sand bags on the deck; bottom pressure history as in the statement."
+}

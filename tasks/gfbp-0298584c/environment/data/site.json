@@ -1,0 +1,149 @@
+{
+ "stratigraphy": [
+  {
+   "top_m": 0.0,
+   "bottom_m": -1.5,
+   "description": "brown-yellow stiff silty clay, densely cracked and fissured by desiccation (open cracks up to 15 mm wide, to about 1.2 m depth), top 100 mm stripped"
+  },
+  {
+   "top_m": -1.5,
+   "bottom_m": -10.0,
+   "description": "brown-yellow, grey-mottled and mixed grey clay with iron concretions in places, calcareous concretions below about 8 m; stiff, unsaturated above the water table"
+  }
+ ],
+ "groundwater": "Regional water table about 10-12 m below the crest and 1-2 m below the toe (source Fig. 7); unsaturated above it. Initial pore-water pressure profiles in the bare area just before the rainfall are given in the profiles.",
+ "geometry": "Planar face at 22 deg, height about 11 m (crest about 107 m, toe trench about 96 m elevation). Instrument rows at 5, 15 and 25 m down the slope from the top edge of the 31 m long bare area; toe trench at 31 m.",
+ "rainfall_daily_totals_mm": "Measured daily rainfall on the bare area (artificial plus natural), day 0 to day 7: 49.5, 42.6, 83.1, 51.1, 60.6, 57.9, 64.6, 23.8 mm (source Fig. 10, digitised +/- 1.5 mm; total 433 mm against about 430 mm stated in the text).",
+ "profiles": [
+  {
+   "quantity": "initial pore-water pressure (kPa) at row R1 (upper slope), bare area, just before the rainfall",
+   "depth_m": [
+    0.3,
+    0.9,
+    1.1,
+    1.4
+   ],
+   "value": [
+    -600,
+    -595,
+    -52,
+    -27
+   ],
+   "source": "source Fig. 14(a), thermal-conductivity sensors above 1 m and tensiometers below, digitised +/- 5 kPa (+/- 15 kPa for the two shallow sensors)"
+  },
+  {
+   "quantity": "initial pore-water pressure (kPa) at row R2 (mid-slope), bare area, just before the rainfall",
+   "depth_m": [
+    0.6,
+    1.2,
+    1.4,
+    1.6
+   ],
+   "value": [
+    -235,
+    -37,
+    -25,
+    -18
+   ],
+   "source": "source Fig. 14(b) and Fig. 13(b), digitised +/- 3 kPa"
+  },
+  {
+   "quantity": "initial pore-water pressure (kPa) at row R3 (lower slope), bare area, just before the rainfall",
+   "depth_m": [
+    0.6,
+    1.2,
+    1.8,
+    2.4
+   ],
+   "value": [
+    -65,
+    -51,
+    -11,
+    -4
+   ],
+   "source": "source Fig. 14(c) and Fig. 13(c), digitised +/- 3 kPa (the 1.2 m value reads -49 in Fig. 14 and -54 in Fig. 13)"
+  },
+  {
+   "quantity": "dry density (Mg/m3), mid-slope boreholes",
+   "depth_m": [
+    0.1,
+    0.4,
+    0.7,
+    1.0,
+    1.3,
+    1.6,
+    1.8,
+    2.0,
+    2.7,
+    3.7,
+    4.7,
+    5.7,
+    6.7,
+    7.7
+   ],
+   "value": [
+    1.49,
+    1.51,
+    1.55,
+    1.57,
+    1.6,
+    1.56,
+    1.49,
+    1.57,
+    1.61,
+    1.57,
+    1.61,
+    1.61,
+    1.59,
+    1.56
+   ],
+   "source": "source Fig. 2, digitised from a low-resolution figure, +/- 0.02 Mg/m3"
+  },
+  {
+   "quantity": "undrained shear strength cu (kPa), mid-slope borehole",
+   "depth_m": [
+    1.1,
+    2.1,
+    3.1,
+    4.1,
+    5.1,
+    6.1,
+    7.1
+   ],
+   "value": [
+    80,
+    72,
+    97,
+    92,
+    60,
+    40,
+    115
+   ],
+   "source": "source Fig. 2, digitised +/- 5 kPa"
+  },
+  {
+   "quantity": "K0 from dilatometer (K0,DMT), mid-slope borehole",
+   "depth_m": [
+    1.1,
+    2.1,
+    3.1,
+    4.1,
+    5.1,
+    6.1,
+    7.1
+   ],
+   "value": [
+    2.8,
+    2.0,
+    1.9,
+    1.7,
+    1.1,
+    0.8,
+    1.3
+   ],
+   "source": "source Fig. 2, digitised +/- 0.1"
+  }
+ ],
+ "tests": "Index: LL 49.5 %, PI 30, silty clay of intermediate plasticity; clay minerals illite 31-35 %, montmorillonite 16-22 %, kaolinite 8 %. Natural water content in mid-slope boreholes (source Fig. 2): about 14 % at 0.25 m, about 20 % at 0.6 m, 20-23 % from 1 to 8 m with occasional values up to 27-29 % near 7 m. SPT N (source Fig. 2): 14-17 from 1 to 5 m, 19-25 from 6 to 8 m. Soil-water characteristic curves on specimens trimmed from block samples at 1 m depth, gravimetric water content (%) versus matric suction (kPa), source Fig. 4 digitised +/- 0.2 %: drying (2-bar extractor) 0.1: 26.0; 1.7: 24.7; 5: 24.5; 10: 24.1; 25: 23.5; 50: 23.0; 100: 22.5; 200: 21.6; drying (5-bar pressure plate) continues to 350: 20.9 and 500: 20.2; wetting 0.1: 26.2; 1.2: 24.1; 5: 23.3; 10: 22.8; 25: 22.4; 50: 22.1; 100: 21.8; 200: 21.6. The curve is flat (high water retention) and hysteresis is small. Double-ring infiltration test on cracked ground near the area (source Fig. 5, digitised): infiltration rate about 2.6e-5 m/s at the start, 1e-5 m/s after 0.3 h, 3.1e-6 m/s at 1.4 h, 1.6e-6 m/s at 3 h, 9e-7 m/s at 6 h, 3.9e-7 m/s at 12 h, 3.6e-7 m/s at 24 h, 3.1e-7 m/s at 48 h and 3.0e-7 m/s at 96 h; the authors attribute the fall to the filling and closing of open cracks as the soil swells. The authors describe the water permeability of the expansive clay as of the order of 1e-7 m/s.",
+ "structures": "None. Runoff collecting trench along the toe with a V-notch flowmeter; tipping-bucket rain gauge in the area."
+}

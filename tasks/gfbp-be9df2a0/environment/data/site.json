@@ -1,0 +1,187 @@
+{
+ "stratigraphy": [
+  {
+   "top_m": 0.0,
+   "bottom_m": -2.0,
+   "description": "colluvial cover: medium- to low-plasticity silty sand (SM), becoming finer with depth, no cementation found; thickness varies from about 0.5 m to more than 5 m over the area, about 1.8-2.8 m at the instrument clusters (bottom_m here is indicative only)"
+  },
+  {
+   "top_m": -2.0,
+   "bottom_m": -10.0,
+   "description": "weathered sandstone over marlstone bedrock, horizontally bedded, with open interconnected fissures (several cm wide, partly soil-filled) running parallel to the slope contours"
+  }
+ ],
+ "groundwater": "Before sprinkling the water table lay within the bedrock, below the soil cover; the cover was unsaturated (initial pore-water pressures from -2 to -7 kPa, see profiles). Water exfiltrated from bedrock fissures in the upper part of the failed area (near cluster 3), observed after failure.",
+ "profiles": [
+  {
+   "quantity": "initial pore-water pressure at t = 0 (kPa), cluster 1 (lower slope), tensiometers",
+   "depth_m": [
+    0.15,
+    0.3,
+    0.6,
+    0.9,
+    1.2,
+    1.5
+   ],
+   "value": [
+    -6.0,
+    -6.0,
+    -1.4,
+    -3.7,
+    -2.4,
+    -2.7
+   ],
+   "source": "source Fig. 8a, digitised +/- 0.5 kPa"
+  },
+  {
+   "quantity": "initial pore-water pressure at t = 0 (kPa), cluster 2 (mid-slope), tensiometers",
+   "depth_m": [
+    0.15,
+    0.3,
+    0.6,
+    0.9,
+    1.2,
+    1.5
+   ],
+   "value": [
+    -5.4,
+    -2.7,
+    -6.6,
+    -7.2,
+    -5.1,
+    -6.3
+   ],
+   "source": "source Fig. 8b, digitised +/- 0.5 kPa"
+  },
+  {
+   "quantity": "initial pore-water pressure at t = 0 (kPa), cluster 3 (upper slope), tensiometers",
+   "depth_m": [
+    0.15,
+    0.3,
+    0.6,
+    0.9,
+    1.2,
+    1.5
+   ],
+   "value": [
+    -5.6,
+    -6.4,
+    -3.0,
+    -7.0,
+    -3.2,
+    -3.6
+   ],
+   "source": "source Fig. 8c, digitised +/- 0.5 kPa"
+  },
+  {
+   "quantity": "rainfall intensity in the upper zone I (mm/h), hourly mean of the rain-gauge trace, interval starting at t (h)",
+   "depth_m": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "value": [
+    22,
+    23,
+    13,
+    28,
+    26,
+    19.5,
+    22,
+    23.5,
+    13.5,
+    13,
+    22,
+    24.5,
+    22.5,
+    19,
+    17
+   ],
+   "source": "source Fig. 7 (rain-gauge field data, zone I), digitised by eye at 1 h resolution, +/- 3 mm/h; the 'depth_m' column holds the start time of each 1 h interval in hours; the 0-1 h value includes a short stop at about 0.4-0.55 h and the 2-3 h value includes the supply interruption from about 2.5 h"
+  },
+  {
+   "quantity": "wetting-path water retention data of an undisturbed sample, volumetric water content (-) versus suction; 'depth_m' column holds suction in kPa",
+   "depth_m": [
+    0.1,
+    1.24,
+    2.7,
+    6.3,
+    9.1,
+    12.1,
+    16.6,
+    26.5,
+    66
+   ],
+   "value": [
+    0.52,
+    0.44,
+    0.27,
+    0.24,
+    0.23,
+    0.23,
+    0.19,
+    0.18,
+    0.17
+   ],
+   "source": "source Fig. 4a (axis-translation tests), digitised +/- 0.015 in water content and +/- 10 % in suction"
+  },
+  {
+   "quantity": "drying-path water retention data of an undisturbed sample, volumetric water content (-) versus suction; 'depth_m' column holds suction in kPa",
+   "depth_m": [
+    0.1,
+    1.46,
+    4.1,
+    7.5,
+    12.4,
+    17.2,
+    36,
+    56,
+    75,
+    96
+   ],
+   "value": [
+    0.52,
+    0.48,
+    0.41,
+    0.36,
+    0.33,
+    0.31,
+    0.28,
+    0.28,
+    0.27,
+    0.27
+   ],
+   "source": "source Fig. 4a (axis-translation tests), digitised +/- 0.015 in water content and +/- 10 % in suction"
+  },
+  {
+   "quantity": "relative hydraulic conductivity Kr = k/ksat (-) of reconstituted cover soil versus suction, instantaneous profile method; 'depth_m' column holds suction in kPa",
+   "depth_m": [
+    3.6,
+    10,
+    20,
+    46
+   ],
+   "value": [
+    0.18,
+    0.012,
+    0.0011,
+    3.7e-05
+   ],
+   "source": "source Fig. 4a (HCF curve), digitised +/- 0.2 log cycles"
+  }
+ ],
+ "tests": "Cover soil (Table 1 of the source): D10 = 0.015 mm, D30 = 0.07 mm, D50 = 0.13 mm, D60 = 0.19 mm; specific gravity 2.6; minimum and maximum dry unit weight 12.5 and 15.3 kN/m3; plasticity index 9.9 % (about 10 %); USCS SM, medium- to low-plasticity silty sand; mean in situ void ratio 0.9 (12 ring samples); mean in situ gravimetric water content 19.6 %. Saturated hydraulic conductivity: about 5e-6 m/s from laboratory tests on undisturbed ring samples (another report of the same laboratory work gives about 1e-6 m/s), and 1e-5 to 1e-4 m/s from in situ permeability measurements on the slope. Water retention: wetting and drying curves of an undisturbed sample by axis translation (see profiles); suction drops abruptly to near zero as the water content approaches saturation, and the air-entry suction on the drying path is about 1-2 kPa. Water retention tests on statically compacted samples show that the curve depends on void ratio. Strength: drained and undrained triaxial compression tests on natural undisturbed samples give a critical-state stress ratio of about 1.3. Two unsaturated constant-shear-drained triaxial tests on moist-tamped specimens (initial void ratios 1.08 and 0.86, water content 16.5-16.6 %), anisotropically consolidated at stress ratios of 1.2 and 1.06 after isotropic consolidation to 12.3 and 14.3 kPa and then wetted by water injection at constant deviator stress, failed at a stress ratio q/p' = 1.47 (higher than the critical-state ratio because of dilatancy at very low confining stress). Saturated constant-axial-load tests on natural samples, in which pore pressure was raised at constant total stress, also failed on the dry side of the critical state. Volumetric water content measured by TDR at cluster 3 before sprinkling was 0.25-0.28 at 0.6-1.2 m depth.",
+ "structures": "None. Instruments: tensiometers at 0.15, 0.30, 0.60, 0.90, 1.20 and 1.50 m depth in each cluster; TDR probes; flexible inclinometers grouted 0.2 m into bedrock; earth pressure cells at 0.6 m depth."
+}

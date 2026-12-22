@@ -1,0 +1,10 @@
+# Source papers are copyrighted and are not redistributed. Each case lists its full citation
+# (cases/<id>.json, "sources") so the paper can be obtained from the publisher.
+sources/
+
+# Harbor job output
+jobs/
+
+__pycache__/
+*.pyc
+.DS_Store

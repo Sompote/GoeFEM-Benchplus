@@ -1,0 +1,114 @@
+{
+ "stratigraphy": [
+  {
+   "top_m": 0.0,
+   "bottom_m": -18.0,
+   "description": "seawater (about 17-20 m deep; depth below sea level, the seabed is at the top of the clay); then 1.5 m sand blanket placed before reclamation"
+  },
+  {
+   "top_m": -18.0,
+   "bottom_m": -37.0,
+   "description": "soft post-glacial marine clay, high plasticity, water content 66-110 %, thickness 17.3-20.7 m at the three locations (see statement); described in five equal sublayers from top (1) to bottom (5)"
+  },
+  {
+   "top_m": -37.0,
+   "bottom_m": -45.0,
+   "description": "Pleistocene sand (drainage boundary at the base of the soft clay), followed by alternating Pleistocene clay and sand layers to more than 400 m below seabed (not modelled)"
+  }
+ ],
+ "groundwater": "offshore; hydrostatic pore pressure from the sea surface before reclamation; the sand blanket, the sand drains and the underlying sand layer drain freely",
+ "profiles": [
+  {
+   "quantity": "natural water content wo (%), soft clay sublayers 1-5 at relative depth z/L0 = 0.1, 0.3, 0.5, 0.7, 0.9",
+   "depth_m": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+   ],
+   "value": [
+    110,
+    96,
+    86,
+    74,
+    66
+   ],
+   "source": "source Table 1 (site averages); depth_m here is z/L0, the relative depth in the layer"
+  },
+  {
+   "quantity": "liquid limit wL (%), same sublayers",
+   "depth_m": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+   ],
+   "value": [
+    102,
+    99,
+    90,
+    78,
+    66
+   ],
+   "source": "source Table 1; depth as z/L0"
+  },
+  {
+   "quantity": "plastic limit wP (%), same sublayers",
+   "depth_m": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+   ],
+   "value": [
+    35,
+    35,
+    32,
+    30,
+    30
+   ],
+   "source": "source Table 1; depth as z/L0"
+  },
+  {
+   "quantity": "pre-loading void ratio e0, same sublayers",
+   "depth_m": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+   ],
+   "value": [
+    2.933,
+    2.56,
+    2.293,
+    1.973,
+    1.76
+   ],
+   "source": "source Table 1 (computed by the source from wo and Gs); depth as z/L0"
+  },
+  {
+   "quantity": "preconsolidation ratio sigma'p / sigma'v0 from IL and CRS oedometer tests (representative value per sublayer)",
+   "depth_m": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+   ],
+   "value": [
+    2.1,
+    1.6,
+    1.5,
+    1.5,
+    1.5
+   ],
+   "source": "source Table 1 and Fig. 5 (CRS values corrected to the end-of-primary strain rate); depth as z/L0"
+  }
+ ],
+ "tests": "Clay-size fraction (< 5 micron) about 45 %. Specific gravity implied by e0/wo is about 2.67. Oedometer compressibility (IL and CRS tests, summarised as the secant compression index Cc' = de/dlog sigma'v from sigma'p to sigma'v): Cc' decreases with sigma'v/sigma'p and increases with e0; for e0 = 3.0, Cc' is about 3.3 at sigma'v/sigma'p just above 1, about 2.0 at 4 and about 1.4 at 30; for e0 = 1.6, Cc' is about 1.15 just above 1 and about 0.75 at 30 (source Fig. 7, digitised +/- 0.1). Recompression is small (Cr/Cc about 0.1). Secondary compression Calpha/Cc about 0.03-0.04 for the clays of the bay. No direct permeability test data exist for this clay; consolidation rates observed in incremental-loading oedometer tests are the only permeability evidence.",
+ "structures": "Sand blanket 1.5 m; displacement-type sand drains 0.40 m diameter on a 2.5 m square grid, fully penetrating the soft clay. Reclamation fill: total unit weight above water 19.6-22.8 kN/m3, submerged 11.8-12.4 kN/m3; the seabed loads in the statement already include these effects."
+}
