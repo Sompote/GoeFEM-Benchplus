@@ -1,0 +1,50 @@
+[
+ {
+  "doi": "10.1680/feaigea.27831",
+  "status": "ok",
+  "note": "ICE Virtual Library, verified on Crossref",
+  "match": "Potts, D.M., Zdravkovic, L., 2001. Finite Element Analysis in Geotechn"
+ },
+ {
+  "doi": "10.32657/10356/13110",
+  "status": "ok",
+  "note": "NTU thesis DOI, verified on Crossref",
+  "match": "Halim, D. (2008). Effect of excavation on performance of adjacent buil"
+ },
+ {
+  "doi": "10.3233/978-1-61499-656-9-2171",
+  "status": "ok",
+  "note": "16th ICSMGE Osaka, verified on Crossref",
+  "match": "Santos, J.A., Leal Duarte, R.J., Viana da Fonseca, A. and Costa Esteve"
+ },
+ {
+  "doi": null,
+  "status": "no-doi",
+  "note": "DPhil thesis; the Crossref hit is a different journal paper",
+  "match": "Dong, Y. (2014). Advanced finite element analysis of deep excavation c"
+ },
+ {
+  "doi": null,
+  "status": "no-doi",
+  "note": "PhD thesis; the Crossref hit is a different journal paper",
+  "match": "Van Eekelen, S.J.M. (2015). Basal Reinforced Piled Embankments: Experi"
+ },
+ {
+  "doi": null,
+  "status": "no-doi",
+  "note": "PhD thesis; the Crossref hit is a different journal paper",
+  "match": "Van Eekelen, S.J.M. (2015). Basal Reinforced Piled Embankments: Experi"
+ },
+ {
+  "doi": null,
+  "status": "no-doi",
+  "note": "CDOT report; the Crossref hit is a different conference paper",
+  "match": "Abu-Hejleh, N., Outcalt, S., Wang, T. and Zornberg, J.G. (2000). Perfo"
+ },
+ {
+  "doi": null,
+  "status": "no-doi",
+  "note": "CDOT report; the Crossref hit is a different conference paper",
+  "match": "Abu-Hejleh, N., Zornberg, J.G., Wang, T., McMullen, M. and Outcalt, W."
+ }
+]
